@@ -1,4 +1,4 @@
-# UESTC 现代信号处理复习资料
+# UESTC 现代信号处理（基础）
 
 **[下载开卷题解（PDF，198 页）](https://github.com/ShuoFeng-n/UESTC-Modern-Signal-Processing/raw/refs/heads/main/%E7%8E%B0%E4%BB%A3%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86%E5%BC%80%E5%8D%B7%E8%80%83%E8%AF%95%E9%A2%98%E8%A7%A3%E5%A4%A7%E5%85%A8_%E4%B8%AA%E4%BA%BA%E6%8E%A8%E5%AF%BC%E7%89%88.pdf)**　历年大题、公式速查、课后题推导与 MATLAB 仿真题
 
